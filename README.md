@@ -15,6 +15,14 @@ AI Dream 梦星 — 热门 AI 模型插件合集
 - ppt-master — 生成能改的 PPT，带形状、图表和动画。
 - graphify — 改代码前先看清仓库结构。https://github.com/Graphify-Labs/graphify
 
+## 写论文专用
+
+- docx-skill-4-cn-paper — 中文论文排版：课程论文、毕业设计、数模论文，A4、宋体小四、三线表、公式编号，Markdown 转 Word。https://github.com/zanw1/docx-skill-4-cn-paper
+- md-to-word — 把 Markdown 确定性编译成规范 Word，公式、目录、页码、参考文献都按要求来。https://github.com/ls-open/md-to-word
+- nature-skills / nature-paper2word — 按期刊和学校要求把稿件导出成 Word。https://github.com/Yuan1z0825/nature-skills
+
+写论文用法：把你的 Word 要求（模板、字体、字号、页边距、引用格式）发给我，我按上面这几个插件的规范给你写，再导出成 .docx。
+
 ## 按用途找
 
 - 编程：obra/superpowers、mattpocock/skills、addyosmani/agent-skills

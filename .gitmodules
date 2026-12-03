@@ -10,3 +10,12 @@
 [submodule "plugins/graphify"]
 	path = plugins/graphify
 	url = https://github.com/Graphify-Labs/graphify.git
+[submodule "plugins/docx-skill-4-cn-paper"]
+	path = plugins/docx-skill-4-cn-paper
+	url = https://github.com/zanw1/docx-skill-4-cn-paper.git
+[submodule "plugins/md-to-word"]
+	path = plugins/md-to-word
+	url = https://github.com/ls-open/md-to-word.git
+[submodule "plugins/nature-skills"]
+	path = plugins/nature-skills
+	url = https://github.com/Yuan1z0825/nature-skills.git

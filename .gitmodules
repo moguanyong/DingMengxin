@@ -1,0 +1,12 @@
+[submodule "plugins/anthropics-skills"]
+	path = plugins/anthropics-skills
+	url = https://github.com/anthropics/skills.git
+[submodule "plugins/obra-superpowers"]
+	path = plugins/obra-superpowers
+	url = https://github.com/obra/superpowers.git
+[submodule "plugins/mattpocock-skills"]
+	path = plugins/mattpocock-skills
+	url = https://github.com/mattpocock/skills.git
+[submodule "plugins/graphify"]
+	path = plugins/graphify
+	url = https://github.com/Graphify-Labs/graphify.git

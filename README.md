@@ -9,8 +9,8 @@ AI Dream 梦星 — 热门 AI 模型插件合集
 - anthropics/skills — 官方文档技能：PDF、表格、幻灯片照着样本做。https://github.com/anthropics/skills
 - obra/superpowers — 先出计划再动手改代码。https://github.com/obra/superpowers
 - mattpocock/skills — 按资深工程师的习惯改代码。https://github.com/mattpocock/skills
-- ui-ux-pro-max-skill — 网页、后台、移动端都能用的界面方向。https://github.com/davidmarsden/uk-llm-leaderboard （注：以仓库实际地址为准，见下方说明）
-- impeccable — 合并前指出界面哪里像通用模板。https://github.com/impeccable-dev/impeccable
+- ui-ux-pro-max-skill — 网页、后台、移动端都能用的界面方向。
+- impeccable — 合并前指出界面哪里像通用模板。
 - security-audit-skill — 按阶段做安全审计，结果可以复查。
 - ppt-master — 生成能改的 PPT，带形状、图表和动画。
 - graphify — 改代码前先看清仓库结构。https://github.com/Graphify-Labs/graphify

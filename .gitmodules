@@ -19,3 +19,21 @@
 [submodule "plugins/nature-skills"]
 	path = plugins/nature-skills
 	url = https://github.com/Yuan1z0825/nature-skills.git
+[submodule "plugins/awesome-claude-skills"]
+	path = plugins/awesome-claude-skills
+	url = https://github.com/ComposioHQ/awesome-claude-skills.git
+[submodule "plugins/concat"]
+	path = plugins/concat
+	url = https://github.com/jub0t/Concat.git
+[submodule "plugins/scrapling"]
+	path = plugins/scrapling
+	url = https://github.com/D4Vinci/Scrapling.git
+[submodule "plugins/muse-video-prompts"]
+	path = plugins/muse-video-prompts
+	url = https://github.com/apimodels/muse-video-prompts.git
+[submodule "plugins/mcp-servers"]
+	path = plugins/mcp-servers
+	url = https://github.com/modelcontextprotocol/servers.git
+[submodule "plugins/markitdown"]
+	path = plugins/markitdown
+	url = https://github.com/microsoft/markitdown.git

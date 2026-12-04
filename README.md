@@ -4,6 +4,10 @@ AI Dream 梦星 — 热门 AI 模型插件合集
 
 这个仓库收集现在很火的 AI 插件 / Skills，点链接就能去原仓库看和安装。
 
+## 怎么装
+
+下载本仓库后运行 `bash plugins/install.sh`，就会在 `plugins/` 下面直接克隆全部 13 个插件，不用子模块拉取。`.gitmodules` 只是清单，列了这 13 个的地址。
+
 ## 先装这几个
 
 - anthropics/skills — 官方文档技能：PDF、表格、幻灯片照着样本做。https://github.com/anthropics/skills
@@ -14,6 +18,19 @@ AI Dream 梦星 — 热门 AI 模型插件合集
 - security-audit-skill — 按阶段做安全审计，结果可以复查。
 - ppt-master — 生成能改的 PPT，带形状、图表和动画。
 - graphify — 改代码前先看清仓库结构。https://github.com/Graphify-Labs/graphify
+
+## Muse 必装 8 个 Skills（抖音 h21，2026-11-30）
+
+新手先装 1 和 2：1 管挑，2 管干活，剩下按需加。来源：https://www.douyin.com/note/7713864180311438262
+
+- ComposioHQ/awesome-claude-skills — 8.1万星，技能总目录，文档、设计、开发、营销已分类，每个技能附出处和链接。https://github.com/ComposioHQ/awesome-claude-skills
+- obra/superpowers — 33万星，Agent 技能框架，先想清楚再动手，边做边自查。（已在上面）https://github.com/obra/superpowers
+- jub0t/Concat — 2.3万星，全自动剪辑，开源剪映替代，本地运行，自动字幕、配音、抠像。https://github.com/jub0t/Concat
+- D4Vinci/Scrapling — 10.7万星，网页抓取框架，盯竞品价格、扒选品数据，抓回来是干净表格。https://github.com/D4Vinci/Scrapling
+- apimodels/muse-video-prompts — 视频提示词库，从 X 收集的真实出片提示词，每条标原作者和原帖链接。https://github.com/apimodels/muse-video-prompts
+- anthropics/skills — 20.2万星，官方技能库，文档、表格、PPT 开箱即用。（已在上面）https://github.com/anthropics/skills
+- modelcontextprotocol/servers — 9.2万星，MCP 服务器合集，给 AI 接文件、数据库、浏览器、地图。https://github.com/modelcontextprotocol/servers
+- microsoft/markitdown — 19.9万星，PDF、Word、PPT、Excel 一键转 Markdown 再喂给 AI。https://github.com/microsoft/markitdown
 
 ## 写论文专用
 

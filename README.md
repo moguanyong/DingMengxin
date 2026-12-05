@@ -6,7 +6,7 @@ AI Dream 梦星 — 热门 AI 模型插件合集
 
 ## 怎么装
 
-下载本仓库后运行 `bash plugins/install.sh`，就会在 `plugins/` 下面直接克隆全部 13 个插件，不用子模块拉取。`.gitmodules` 只是清单，列了这 13 个的地址。
+下载本仓库后运行 `bash plugins/install.sh`，就会在 `plugins/` 下面直接克隆全部 22 个插件，不用子模块拉取。`.gitmodules` 只是清单，列了这 22 个的地址。
 
 ## 先装这几个
 
@@ -39,6 +39,22 @@ AI Dream 梦星 — 热门 AI 模型插件合集
 - nature-skills / nature-paper2word — 按期刊和学校要求把稿件导出成 Word。https://github.com/Yuan1z0825/nature-skills
 
 写论文用法：把你的 Word 要求（模板、字体、字号、页边距、引用格式）发给我，我按上面这几个插件的规范给你写，再导出成 .docx。
+
+## 做动画专用（抖音，2026-12-06）
+
+按「找节拍 → 加声音 → 对台词 → 打磨 → 导出」整理，做动画时画面和声音一起到位。来源：https://v.douyin.com/tfejbq63LGo/
+
+- librosa — 检测节拍，帮助动作和剪点对齐。https://github.com/librosa/librosa
+- Openverse — 搜索可用开放许可的配乐和音效，API：https://api.openverse.org/v1/ ，项目仓库：https://github.com/WordPress/openverse
+- WhisperX — 用词级时间戳对齐台词与字幕。https://github.com/m-bain/whisperX
+- EffectCraft — 基于 Rust 的动效与视频合成工具。https://github.com/storytold/effectcraft
+- three.quarks — 给 three.js 场景增加粒子、火花和拖尾。https://github.com/Alchemist0823/three.quarks
+- react-postprocessing — 在 React Three Fiber 中处理光晕、暗角等效果。https://github.com/pmndrs/react-postprocessing
+- blender-skills — 为 Agent 提供 Blender 工作流程。https://github.com/EL4CTEO/blender-skills
+- Remotion Skills — Remotion 官方视频制作技能。https://github.com/remotion-dev/skills
+- FFmpeg — 合成并导出画面与声音。https://github.com/FFmpeg/FFmpeg
+
+音效和音乐请按素材各自的授权使用，Remotion 按适用许可使用。
 
 ## 按用途找
 

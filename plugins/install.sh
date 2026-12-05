@@ -1,7 +1,7 @@
 #!/bin/bash
 # 一键安装全部热门 AI 插件（直接克隆方式，不用子模块）
 # 用法：bash plugins/install.sh
-# 下载本仓库后运行这个脚本，就会在 plugins/ 下面直接克隆全部 13 个插件
+# 下载本仓库后运行这个脚本，就会在 plugins/ 下面直接克隆全部 22 个插件
 set -e
 cd "$(dirname "$0")/.."
 mkdir -p plugins
@@ -33,4 +33,22 @@ clone_one https://github.com/apimodels/muse-video-prompts.git plugins/muse-video
 clone_one https://github.com/modelcontextprotocol/servers.git plugins/mcp-servers
 clone_one https://github.com/microsoft/markitdown.git plugins/markitdown
 
-echo "已安装：anthropics/skills、obra/superpowers、mattpocock/skills、graphify、docx-skill-4-cn-paper、md-to-word、nature-skills、awesome-claude-skills、concat、scrapling、muse-video-prompts、mcp-servers、markitdown"
+clone_one https://github.com/librosa/librosa.git plugins/librosa
+
+clone_one https://github.com/WordPress/openverse.git plugins/openverse
+
+clone_one https://github.com/m-bain/whisperX.git plugins/whisperx
+
+clone_one https://github.com/storytold/effectcraft.git plugins/effectcraft
+
+clone_one https://github.com/Alchemist0823/three.quarks.git plugins/three-quarks
+
+clone_one https://github.com/pmndrs/react-postprocessing.git plugins/react-postprocessing
+
+clone_one https://github.com/EL4CTEO/blender-skills.git plugins/blender-skills
+
+clone_one https://github.com/remotion-dev/skills.git plugins/remotion-skills
+
+clone_one https://github.com/FFmpeg/FFmpeg.git plugins/ffmpeg
+
+echo "已安装：anthropics/skills、obra/superpowers、mattpocock/skills、graphify、docx-skill-4-cn-paper、md-to-word、nature-skills、awesome-claude-skills、concat、scrapling、muse-video-prompts、mcp-servers、markitdown、librosa、openverse、whisperx、effectcraft、three-quarks、react-postprocessing、blender-skills、remotion-skills、ffmpeg"

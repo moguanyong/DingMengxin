@@ -37,3 +37,39 @@
 [submodule "plugins/markitdown"]
 	path = plugins/markitdown
 	url = https://github.com/microsoft/markitdown.git
+
+[submodule "plugins/librosa"]
+	path = plugins/librosa
+	url = https://github.com/librosa/librosa.git
+
+[submodule "plugins/openverse"]
+	path = plugins/openverse
+	url = https://github.com/WordPress/openverse.git
+
+[submodule "plugins/whisperx"]
+	path = plugins/whisperx
+	url = https://github.com/m-bain/whisperX.git
+
+[submodule "plugins/effectcraft"]
+	path = plugins/effectcraft
+	url = https://github.com/storytold/effectcraft.git
+
+[submodule "plugins/three-quarks"]
+	path = plugins/three-quarks
+	url = https://github.com/Alchemist0823/three.quarks.git
+
+[submodule "plugins/react-postprocessing"]
+	path = plugins/react-postprocessing
+	url = https://github.com/pmndrs/react-postprocessing.git
+
+[submodule "plugins/blender-skills"]
+	path = plugins/blender-skills
+	url = https://github.com/EL4CTEO/blender-skills.git
+
+[submodule "plugins/remotion-skills"]
+	path = plugins/remotion-skills
+	url = https://github.com/remotion-dev/skills.git
+
+[submodule "plugins/ffmpeg"]
+	path = plugins/ffmpeg
+	url = https://github.com/FFmpeg/FFmpeg.git
